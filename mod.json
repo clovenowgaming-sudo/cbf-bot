@@ -1,0 +1,56 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "zwi.cbfbot",
+	"name": "CBFBot",
+	"version": "v1.10.1",
+	"developer": "zwi",
+	"description": "Macro bot that records Click Between Frames / Steps sub-step inputs to .gdr2.",
+	"tags": [
+		"gameplay",
+		"utility"
+	],
+	"settings": {
+		"frame-fix": {
+			"name": "Frame Fix",
+			"description": "Follows the recorded path during playback so practice-mode recordings do not drift.",
+			"type": "bool",
+			"default": true
+		},
+		"safe-mode": {
+			"name": "Safe Mode",
+			"description": "Don't save progress in a level after a macro was played in it.",
+			"type": "bool",
+			"default": true
+		},
+		"autosave": {
+			"name": "Autosave",
+			"description": "Save the recording when you pause, finish or quit.",
+			"type": "bool",
+			"default": true
+		},
+		"count-horizon": {
+			"name": "CB Count: survive ticks",
+			"description": "How long a shifted input must survive to count (240 = 1 s). Longer is stricter and slower.",
+			"type": "int",
+			"default": 480,
+			"min": 240,
+			"max": 4800
+		},
+		"debug-hud": {
+			"name": "Debug text in corner",
+			"type": "bool",
+			"default": false
+		}
+	},
+	"resources": {
+		"files": [
+			"resources/sfx/*.mp3"
+		]
+	}
+}
